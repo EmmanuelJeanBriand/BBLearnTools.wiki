@@ -10,4 +10,4 @@
 
 * [At the faculty of Sciences and  Engineering, University of Manchester](http://www.elearning.fse.manchester.ac.uk/blog/2018/05/29/mathematical-notation-in-blackboard/). The instructions there are specific to the Faculty Campus, but still contains valuable info.
 * [At John Hopkins University](https://support.ep.jhu.edu/hc/en-us/articles/360050642332-Using-LaTeX-in-Blackboard-Text-Editor) 
-* [S.Zeil from Ohio State University (see section 4.1)](https://www.cs.odu.edu/~zeil/cs390/latest/Public/texmath/index.html) asks his students to install GreaseMonkey or TamperMonkey (add-ons for Firefox and Chrome) to load a [script that loads Mathjax2](https://www.cs.odu.edu/~zeil/BbQuizAids/cs390.user.js). 2021.
+* [S.Zeil from Old Dominion University (see section 4.1)](https://www.cs.odu.edu/~zeil/cs390/latest/Public/texmath/index.html) asks his students to install GreaseMonkey or TamperMonkey (add-ons for Firefox and Chrome) to load a [script that loads Mathjax2](https://www.cs.odu.edu/~zeil/BbQuizAids/cs390.user.js). 2021.
