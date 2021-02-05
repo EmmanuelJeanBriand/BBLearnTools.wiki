@@ -1,0 +1,13 @@
+## Mathjax and Blackboard: references
+
+### General info on Mathjax in Blackboard.
+
+* [MathJax and VTBE Experiments (Ian's Blackboard Blog)](https://iangoh99.blogspot.com/2011/06/mathjax-and-vtbe-experiments.html), 2011. 
+* [How to use MathJax in Blackboard, hbjkoers (Youtube Video)](https://youtu.be/Em2QvS9rdt0) , 2011. 
+* [Mathjax makes creating formulae online easy, Caroline Carlin](https://teltblog.uclan.ac.uk/2018/02/23/mathjax-makes-creating-formulae-online-easy/), 2018.
+
+### Specific uses
+
+* [At the faculty of Sciences and  Engineering, University of Manchester](http://www.elearning.fse.manchester.ac.uk/blog/2018/05/29/mathematical-notation-in-blackboard/). The instructions there are specific to the Faculty Campus, but still contains valuable info.
+* [At John Hopkins University](https://support.ep.jhu.edu/hc/en-us/articles/360050642332-Using-LaTeX-in-Blackboard-Text-Editor) 
+* [S.Zeil from Ohio State University (see section 4.1)](https://www.cs.odu.edu/~zeil/cs390/latest/Public/texmath/index.html) asks his students to install GreaseMonkey or TamperMonkey (add-ons for Firefox and Chrome) to load a [script that loads Mathjax2](https://www.cs.odu.edu/~zeil/BbQuizAids/cs390.user.js). 2021.
