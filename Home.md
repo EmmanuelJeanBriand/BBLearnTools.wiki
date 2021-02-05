@@ -1,4 +1,4 @@
-## Mathjax and Blackboard: references
+## Mathjax and Blackboard: references (rev. Feb 2021)
 
 ### General info on Mathjax in Blackboard.
 
