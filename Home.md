@@ -4,7 +4,7 @@
 
 * [MathJax and VTBE Experiments (Ian's Blackboard Blog)](https://iangoh99.blogspot.com/2011/06/mathjax-and-vtbe-experiments.html), 2011. 
 * [How to use MathJax in Blackboard, hbjkoers (Youtube Video)](https://youtu.be/Em2QvS9rdt0) , 2011. 
-* [Mathjax makes creating formulae online easy, Caroline Carlin](https://teltblog.uclan.ac.uk/2018/02/23/mathjax-makes-creating-formulae-online-easy/), 2018.
+* [Mathjax makes creating formulae online easy, Simon Hawkesworth](https://teltblog.uclan.ac.uk/2018/02/23/mathjax-makes-creating-formulae-online-easy/), 2018.
 
 ### Specific uses
 
