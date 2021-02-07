@@ -14,4 +14,4 @@
 
 ### What about the Moodle LMS?
 
-The [Moodle LMS offers natively Mathjax filter](https://docs.moodle.org/310/en/MathJax_filter). 
+The [Moodle LMS offers natively a Mathjax filter](https://docs.moodle.org/310/en/MathJax_filter). 
