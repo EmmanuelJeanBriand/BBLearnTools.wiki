@@ -1,4 +1,6 @@
-## Mathjax and Blackboard: references (rev. Jan 2023)
+## Mathjax and Blackboard: references (rev. sep. 2023)
+
+> Note: What follows is for Blackboard CLASSIC. In the newer ULTRA version of Blackboard, it seems that it is not anymore possible to include calls to the CDNs in the blackboard exams. Therefore, it does not seem possible to use Mathjax in Blackboard UTLTRA.  
 
 ### General info on Mathjax in Blackboard.
 
@@ -8,7 +10,7 @@
 
 ### Specific uses
 
-* [At the Faculty of Sciences and  Engineering, University of Manchester](http://www.elearning.fse.manchester.ac.uk/fseta/mathematical-notation-in-blackboard/). The instructions there are specific to this campus, but still contains much valuable info.
+* [At the Faculty of Sciences and  Engineering, University of Manchester](https://www.elearning.fse.manchester.ac.uk/fseta/mathematical-notation-in-blackboard/). The instructions there are specific to this campus, but still contains much valuable info.
 * [S.Zeil from Old Dominion University (see section 4.1)](https://www.cs.odu.edu/~zeil/cs390/s21web/Public/texmath/index.html) asks his students to install GreaseMonkey or TamperMonkey (add-ons for Firefox and Chrome) to load a [script that loads Mathjax2](https://www.cs.odu.edu/~zeil/BbQuizAids/cs390.user.js). 2021.
 * [~At John Hopkins University~](https://support.ep.jhu.edu/hc/en-us/articles/360050642332-Using-LaTeX-in-Blackboard-Text-Editor). *Jan. 2023: this page is no longer available, as this university has migrated to Canvas.*
 
