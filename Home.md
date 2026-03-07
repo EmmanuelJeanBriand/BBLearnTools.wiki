@@ -1,6 +1,6 @@
-## Mathjax and Blackboard: references (rev. sep. 2023)
+## Mathjax and Blackboard: references (rev. march 2026)
 
-> Note: What follows is for Blackboard CLASSIC. In the newer ULTRA version of Blackboard, it seems that it is not anymore possible to include calls to the CDNs in the blackboard exams. Therefore, it does not seem possible to use Mathjax in Blackboard UTLTRA.  
+> Note: What follows was written for Blackboard "Original View". In the newer ULTRA version of Blackboard, it seems that it is not anymore possible to include calls to the CDNs in the blackboard exams. But since July 2025, Blackboard Ultra integrates support of LaTeX formulas rendered with Mathjax. See <https://support.anthology.com/s/article/Blackboard-Learn-3900-121-Release>
 
 ### General info on Mathjax in Blackboard.
 
